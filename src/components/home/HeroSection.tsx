@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ChevronDown } from "lucide-react";
+import { ChevronDown, Sparkles } from "lucide-react";
 import { Button } from "@/components/ui/Button";
 import Link from "next/link";
 
@@ -59,6 +59,24 @@ export function HeroSection() {
                             Begin Your Journey
                         </Button>
                     </Link>
+                </motion.div>
+
+                <motion.div
+                    initial={{ opacity: 0, y: 20 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    transition={{ duration: 0.5, delay: 0.6 }}
+                >
+                    <a
+                        href="https://janmashtami.slsinternationalgurukul.org"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-block w-full sm:w-auto"
+                    >
+                        <Button variant="secondary" size="lg" className="group w-full sm:w-auto sm:px-12">
+                            <Sparkles className="mr-2 h-5 w-5 group-hover:rotate-12 transition-transform" />
+                            SLS Janmashtami Registrations 2026
+                        </Button>
+                    </a>
                 </motion.div>
             </div>
 
